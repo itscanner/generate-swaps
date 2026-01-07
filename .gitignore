@@ -1,0 +1,3 @@
+# ignore any input/output files
+*.txt
+*.csv
